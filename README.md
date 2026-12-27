@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Harinipriya M 👋
 
-<!--
-**Harinipriya232006/Harinipriya232006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BTech CSE student at SRM Institute of Science and Technology, interested in Generative AI, AI/ML Engineering, and Data Engineering.
 
-Here are some ideas to get you started:
+## Skills
+- *Languages:* Python, SQL, Java
+- *AI/ML:* Machine Learning, Scikit-learn, Generative AI, LLMs, Prompt Engineering, RAG
+- *Data:* Pandas, Power BI, ETL basics
+- *Cloud:* Microsoft Azure
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+- Building AI/ML projects and learning Generative AI
+- Open to internships in AI/ML, Generative AI, and Data Engineering (Bengaluru / Chennai)
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/harinipriya-m-58b513241/
